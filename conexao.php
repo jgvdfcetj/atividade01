@@ -1,19 +1,23 @@
-<?php include "conexao.php"; ?>
-
-<form action="salvar.php" method="post">
-    Nome: <input type="text" name="nome" required><br><br>
-    Email: <input type="email" name="email" required><br><br>
-    <button type="submit">Salvar</button>
-</form>
-
-<hr>
-
-<h3>Usuários cadastrados:</h3>
-
 <?php
-$result = $conn->query("SELECT * FROM usuarios");
 
-while ($u = $result->fetch_assoc()) {
-    echo $u['id']." - ".$u['nome']." - ".$u['email']."<br>";
+// Conexão com banco de dados
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "test";
+
+$conn = new mysqli($host, $user, $password, $database);
+
+if ($conn->connect_error) {
+    die("Erro de conexão: " . $conn->connect_error);
 }
+
+// Criar tabela se não existir
+$sql = "CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+)";
+$conn->query($sql);
+
 ?>

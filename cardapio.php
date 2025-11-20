@@ -1,70 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-      <link rel="stylesheet" href="cardapio.css" type="text/css"> 
+    <title>Cardápio - Hora do Café</title>
+    <link rel="stylesheet" href="cardapio.css" type="text/css">
 </head>
-   <h2>Cadastro realizado com sucesso!</h2>
-<a href="index.php">Voltar</a>
-
-
-   <header>
-  <h1 class="titulo">Cardápio</h1>
-</header>
+<body>
+    <header>
+        <h1 class="titulo">Cardápio</h1>
+    </header>
 
     <div class="cardapio">
-
+        <!-- Café -->
         <div class="item-box">
-          
-            <img src="cafe.jpg" class="item-img">
-            
-
-            <p class="item-nome"></p>café</p>
-            
-         
-            <p class="preco"></p>$ 10,00</p>
-
-   
-            <input type="checkbox" class="item" value="10">
+            <img src="cafe.jpg" class="item-img" alt="Café">
+            <p class="item-nome">Café</p>
+            <p class="preco">R$ 10,00</p>
+            <input type="checkbox" class="item" value="10" id="cafe">
+            <label for="cafe">Adicionar</label>
         </div>
 
-  
+        <!-- Chá Gelado -->
         <div class="item-box">
-            <img src="cha-gelado.jpg" class="item-img">
-            <p class="item-nome"></p> chá gelado </p>
-            <p class="preco"></p>R$ 5,00</p>
-            <input type="checkbox" class="item" value="5">
+            <img src="cha-gelado.jpg" class="item-img" alt="Chá Gelado">
+            <p class="item-nome">Chá Gelado</p>
+            <p class="preco">R$ 5,00</p>
+            <input type="checkbox" class="item" value="5" id="cha">
+            <label for="cha">Adicionar</label>
         </div>
 
-    
+        <!-- Pão de Queijo -->
         <div class="item-box">
-            <img src="pao.jpg" class="item-img">
-            <p class="item-nome"></p>pão de queijo</p>
-            <p class="preco"></p>R$ 7,00</p>
-            <input type="checkbox" class="item" value="7">
+            <img src="pao.jpg" class="item-img" alt="Pão de Queijo">
+            <p class="item-nome">Pão de Queijo</p>
+            <p class="preco">R$ 7,00</p>
+            <input type="checkbox" class="item" value="7" id="pao">
+            <label for="pao">Adicionar</label>
         </div>
 
-        
+        <!-- Torta de Frango -->
         <div class="item-box">
-            <img src="torta.jpg" class="item-img">
-            <p class="item-nome"></p>torta de frango</p>
-            <p class="preco"></p>R$ 15,00</p>
-            <input type="checkbox" class="item" value="3">
+            <img src="torta.jpg" class="item-img" alt="Torta de Frango">
+            <p class="item-nome">Torta de Frango</p>
+            <p class="preco">R$ 15,00</p>
+            <input type="checkbox" class="item" value="15" id="torta">
+            <label for="torta">Adicionar</label>
         </div>
-
     </div>
 
-    <br>
+    <div class="resumo">
+        <button onclick="calcularTotal()">Calcular Total</button>
+        <h2>Total: R$ <span id="resultado">0,00</span></h2>
+        <a href="index.php">Voltar</a>
+    </div>
 
-    
-    <button onclick="calcularTotal()">Calcular Total</button>
-
-    
-    <h2>Total: R$ <span id="resultado">0,00</span></h2>
-
-    
     <script src="comta.js"></script>
 </body>
 </html>

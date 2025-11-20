@@ -1,27 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-      <link rel="stylesheet" href="login.css" type="text/css"> 
+    <title>Hora do Café - Cadastro</title>
+    <link rel="stylesheet" href="login.css" type="text/css">
 </head>
-   <header class="topo">
-
-
-        <h1>Hora do café </h1> <br>
+<body>
+    <header class="topo">
+        <h1>Hora do café</h1>
         <p>Entre em contato: ☎ (83)98744-456</p>
-
     </header>
 
-    <?php include "conexao.php"; ?>
+    <form action="salvar.php" method="post">
+        <h2>Cadastro</h2>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
 
-<form action="salvar.php" method="post">
-    Nome: <input type="text" name="nome" required><br><br>
-    Email: <input type="email" name="email" required><br><br>
-    <button type="submit">Salvar</button>
-</form>
-   
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <button type="submit">Entrar no Cardápio</button>
+    </form>
 </body>
 </html>
  
